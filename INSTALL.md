@@ -2,7 +2,9 @@
 
 Il pacchetto `2.0.0` contiene una sola skill condivisa, il collegamento MCP cliente e l’alternativa locale protetta. Scegli il percorso nativo disponibile nel client; non copiare istruzioni o configurazioni dell’integrazione interna di agenzia.
 
-## Percorso consigliato: plugin con OAuth
+Per installazioni avviate dalla pagina del plugin e per chi sceglie l’API diretta, segui [Accesso diretto via API](#accesso-diretto-via-api-con-pit-locale-protetto).
+
+## Plugin con OAuth
 
 1. Identifica il client e il supporto a plugin, skill e MCP remoto. Non installare software di sistema o modificare configurazioni estranee per colmare un limite.
 2. Installa il plugin dal marketplace nativo. Il repository Git segue `stable`; non fissarlo a un tag se l’utente vuole il canale aggiornabile.
@@ -43,11 +45,11 @@ Tag e ZIP di release restano snapshot immutabili. Prima di passare da una copia 
 
 La `2.0.0` nei manifest è la versione preparata dai sorgenti: dichiarala pubblicata solo dopo verifica della release o della directory pertinente.
 
-## Alternativa esplicita: PIT locale protetto
+## Accesso diretto via API con PIT locale protetto
 
 Usala se l’utente sceglie la chiave privata, oppure dopo aver spiegato una funzione mancante in OAuth e aver ricevuto la scelta di questo percorso. Un errore di ambito, una funzione mancante o una scrittura incerta non autorizzano il passaggio automatico.
 
-Installa il pacchetto completo o, se serve soltanto questa alternativa, la cartella `skills/futuria-crm` con il percorso ufficiale delle skill del client. Per una copia fissa scegli una release effettivamente pubblicata, senza promettere aggiornamenti automatici. Per Codex puoi usare `$skill-installer` con repository `Futuria-Marketing/futuria-crm-client`, percorso `skills/futuria-crm` e il ref concordato. Non sovrascrivere copie ambigue.
+Installa il pacchetto completo o, se serve soltanto questa alternativa, la cartella `skills/futuria-crm` con il percorso ufficiale delle skill del client. Per una copia fissa scegli una release effettivamente pubblicata, senza promettere aggiornamenti automatici. Per Codex puoi usare `$skill-installer` con repository `Futuria-Marketing/futuria-crm-client`, percorso `skills/futuria-crm` e il ref concordato. Non sovrascrivere copie ambigue. Per questa configurazione usa soltanto gli helper API locali e verifica l’account in sola lettura prima di utilizzarlo.
 
 Segui `skills/futuria-crm/references/getting-started.md` per lo stato, la configurazione protetta e la verifica. Il launcher apre una pagina temporanea solo su `127.0.0.1`; usa Node.js 20 o successivo, oppure il prompt protetto nativo se Node.js manca. Non installare Node.js senza informare l’utente.
 

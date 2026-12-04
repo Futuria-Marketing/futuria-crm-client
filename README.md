@@ -1,6 +1,6 @@
 # Futuria CRM — plugin per agenti AI
 
-Un solo plugin ufficiale **Futuria Marketing**, con una skill condivisa e il collegamento al tuo account **Futuria CRM** tramite MCP e **OAuth**. Accedi nella pagina protetta del servizio: non devi consegnare una chiave all’agente.
+Il plugin **Futuria CRM** collega Codex e Claude Code all’API del tuo account con una chiave privata di integrazione custodita sul computer. Include una skill con procedure CRM e il configuratore protetto. Il pacchetto supporta anche il collegamento MCP con OAuth.
 
 Puoi usarlo nei client che supportano plugin, skill e MCP remoto, tra cui Codex e Claude Code, secondo le funzioni disponibili nel tuo piano e ambiente. L’installazione del pacchetto non dimostra che la connessione sia autenticata o che ogni operazione sia autorizzata.
 
@@ -9,7 +9,7 @@ Puoi usarlo nei client che supportano plugin, skill e MCP remoto, tra cui Codex 
 ```text
 Installa il plugin Futuria CRM dal repository ufficiale
 https://github.com/Futuria-Marketing/futuria-crm-client seguendo INSTALL.md.
-Usa il marketplace nativo del mio client e il collegamento OAuth consigliato.
+Installa il pacchetto nel mio client. Scelgo l’accesso diretto via API con PIT locale protetto: segui la sezione dedicata al PIT, senza avviare OAuth, e verifica l’account in sola lettura.
 Non chiedermi credenziali in chat. Verifica la connessione in sola lettura
 e comunicami account, versione installata ed esito. Se il client non supporta
 questo percorso, spiegami il limite prima di proporre l’alternativa locale.
